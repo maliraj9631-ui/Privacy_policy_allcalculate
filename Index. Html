@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Privacy Policy for All Calculate Android app — details on local calculation storage, on-device camera OCR scanning, Unity Ads integration, user controls, and data deletion."
+  />
+  <meta name="theme-color" content="#131036" />
+  <title>All Calculate – Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-backdrop" aria-hidden="true">
+    <div class="orb orb-violet"></div>
+    <div class="orb orb-blue"></div>
+  </div>
+
+  <!-- Top Navigation / Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="All Calculate Privacy Policy Home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2" width="16" height="20" rx="3"></rect>
+            <line x1="8" y1="6" x2="16" y2="6"></line>
+            <line x1="8" y1="11" x2="8" y2="11.01"></line>
+            <line x1="12" y1="11" x2="12" y2="11.01"></line>
+            <line x1="16" y1="11" x2="16" y2="11.01"></line>
+            <line x1="8" y1="15" x2="8" y2="15.01"></line>
+            <line x1="12" y1="15" x2="12" y2="15.01"></line>
+            <line x1="16" y1="15" x2="16" y2="18"></line>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>All Calculate</strong>
+          <small>Privacy Policy</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle light or dark theme"
+          title="Switch Light / Dark Mode"
+        >
+          <span id="theme-icon" aria-hidden="true">☀</span>
+          <span class="btn-label">Theme</span>
+        </button>
+
+        <button
+          type="button"
+          id="print-btn"
+          class="icon-btn"
+          aria-label="Print or save policy as PDF"
+          title="Print or Save PDF"
+        >
+          <span aria-hidden="true">🖨</span>
+          <span class="btn-label">Print</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-toc-toggle"
+          class="icon-btn mobile-only"
+          aria-expanded="false"
+          aria-controls="toc-sidebar"
+        >
+          <span aria-hidden="true">☰</span>
+          <span>Sections</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container page-shell">
+    <!-- Hero Banner -->
+    <section class="hero glass-card">
+      <div class="hero-pill-row">
+        <span class="pill pill-accent">Android App: com.aj.allcalculate</span>
+        <span class="pill pill-confirm">Effective Date: [Confirm Date — Drafted Dec 9, 2026]</span>
+      </div>
+      <h1>All Calculate – Privacy Policy</h1>
+      <p class="hero-subtitle">
+        This Privacy Policy explains what information the <strong>All Calculate</strong> Android application accesses, stores locally, or shares through third-party SDKs integrated into the app, and outlines the privacy controls available to you.
+      </p>
+
+      <!-- At-a-glance facts strictly matching app implementation -->
+      <div class="summary-grid" role="list" aria-label="Privacy Summary">
+        <article class="summary-tile" role="listitem">
+          <div class="tile-label">Developer Account / Cloud</div>
+          <div class="tile-value">None Required</div>
+          <p>No sign-in, no user accounts, and no developer-hosted calculation servers.</p>
+        </article>
+        <article class="summary-tile" role="listitem">
+          <div class="tile-label">Calculations &amp; Settings</div>
+          <div class="tile-value">Stored On Device</div>
+          <p>History, favorites, preferences, and reward stars remain in local storage.</p>
+        </article>
+        <article class="summary-tile" role="listitem">
+          <div class="tile-label">Camera Scanner (OCR)</div>
+          <div class="tile-value">On-Device ML Kit</div>
+          <p>Optional Camera permission &amp; Photo Picker process math images offline.</p>
+        </article>
+        <article class="summary-tile" role="listitem">
+          <div class="tile-label">Advertising SDK</div>
+          <div class="tile-value">Unity Ads Only</div>
+          <p>Unity Ads is integrated (AdMob is not used). Includes in-app consent choice.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pre-publication Confirmation Banner -->
+    <section class="confirm-banner glass-card" aria-labelledby="confirm-heading">
+      <div class="confirm-header">
+        <div>
+          <h2 id="confirm-heading">Publisher Pre-Publication Confirmation Notice</h2>
+          <p>
+            To avoid inventing any privacy practices, items that depend on your legal identity, Play Console settings, or Unity Dashboard configuration are explicitly flagged with <span class="confirm-tag">Confirm Before Publishing</span>. Review and replace placeholders before publishing this page publicly.
+          </p>
+        </div>
+        <button type="button" id="toggle-checklist-btn" class="ghost-btn" aria-expanded="false" aria-controls="confirm-checklist-panel">
+          Checklist (<span id="confirm-progress">0/6</span>)
+        </button>
+      </div>
+
+      <div id="confirm-checklist-panel" class="checklist-panel" hidden>
+        <ul class="checklist-items">
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="email" /> Replace <code>[Your Email Address]</code> and <code>[Your Name or Company Name]</code> in the Contact section.</label>
+          </li>
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="date" /> Confirm the final <strong>Effective Date</strong> and <strong>Jurisdiction</strong>.</label>
+          </li>
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="backup" /> Confirm whether Android Auto Backup (<code>android:allowBackup="true"</code>) remains enabled or is disabled before release.</label>
+          </li>
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="unity" /> Confirm your <strong>Unity Ads Dashboard</strong> settings (GDPR, US/CCPA privacy, age/COPPA gate, and mediation status).</label>
+          </li>
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="mlkit" /> Confirm Google Play Data Safety disclosures for on-device ML Kit Text Recognition &amp; Unity Ads SDK.</label>
+          </li>
+          <li>
+            <label><input type="checkbox" class="pub-check" data-key="children" /> Confirm your target age group in Google Play Console matches Section 6 (Children's Privacy).</label>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Main Layout: Sidebar ToC + Policy Content -->
+    <div class="content-layout">
+      <aside id="toc-sidebar" class="toc-sidebar glass-card" aria-label="Table of Contents">
+        <div class="toc-title">Contents</div>
+        <nav>
+          <ol class="toc-list">
+            <li><a href="#overview" class="toc-link active">1. Overview &amp; Scope</a></li>
+            <li><a href="#info-collected" class="toc-link">2. Information Collected &amp; Use</a></li>
+            <li><a href="#permissions" class="toc-link">3. App Permissions</a></li>
+            <li><a href="#storage-security" class="toc-link">4. Data Storage &amp; Security</a></li>
+            <li><a href="#advertising" class="toc-link">5. Advertising (Unity Ads)</a></li>
+            <li><a href="#third-party" class="toc-link">6. Third-Party Services</a></li>
+            <li><a href="#children" class="toc-link">7. Children's Privacy</a></li>
+            <li><a href="#deletion-rights" class="toc-link">8. Data Deletion &amp; User Rights</a></li>
+            <li><a href="#changes" class="toc-link">9. Policy Updates</a></li>
+            <li><a href="#contact" class="toc-link">10. Contact Us</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="policy-sections">
+        <section id="overview" class="policy-card glass-card">
+          <h2>1. Overview &amp; Scope</h2>
+          <p>
+            This Privacy Policy applies to the <strong>All Calculate</strong> Android application (package ID: <code>com.aj.allcalculate</code>), published by <span class="placeholder">[Your Name or Company Name]</span> <span class="confirm-tag">Confirm Before Publishing</span>.
+          </p>
+          <p>
+            All Calculate provides Basic, Scientific, and Programmer calculators, an offline symbolic step-by-step math solver, graphing utilities, 10 everyday conversion/financial tools, local calculation history, and a camera/photo math scanner.
+          </p>
+          <p>
+            We do <strong>not</strong> require you to create an account, and we do <strong>not</strong> collect your name, phone number, physical address, or email address inside the app.
+          </p>
+        </section>
+
+        <section id="info-collected" class="policy-card glass-card">
+          <h2>2. Information the App Collects &amp; How It Is Used</h2>
+          <p>Based on the app's functionality, data handled by All Calculate falls into two categories:</p>
+
+          <h3>A. Data Stored Locally on Your Device (Never Sent to Developer Servers)</h3>
+          <ul class="styled-list">
+            <li>
+              <strong>Calculation History &amp; Favorites:</strong> Expressions, calculated results, calculator categories, favorite flags, and timestamps are saved in an on-device Room SQLite database (<code>all_calculate_database</code>) solely so you can review, reload, favorite, or delete your past calculations.
+            </li>
+            <li>
+              <strong>App Preferences &amp; Consent Settings:</strong> Your chosen theme (System/Dark/Light), angle unit (DEG/RAD), scientific notation mode, reduced-motion setting, Unity Ads privacy consent choice, and optional rewarded-ad bonus star counter are stored locally via Jetpack DataStore (<code>all_calculate_prefs</code>).
+            </li>
+            <li>
+              <strong>Math Scanner Inputs (Camera Frames &amp; Selected Photos):</strong> When you use the optional Math Scanner, camera frames or photos you choose through Android's Photo Picker are processed locally on your device to recognize mathematical text. The app does not upload your photos or camera frames to any developer server.
+            </li>
+          </ul>
+
+          <h3>B. Data Processed Automatically by Integrated Third-Party Advertising SDKs</h3>
+          <ul class="styled-list">
+            <li>
+              <strong>Device, Network &amp; Advertising Data (Unity Ads):</strong> When your device is connected to the internet and Unity Ads is initialized, the Unity Ads SDK may collect technical and advertising information—such as your Android Advertising ID, IP address, device model, OS version, app version, network connection type, approximate location inferred from IP, and ad impression/click/completion events—to deliver and measure advertisements and prevent fraud.
+            </li>
+          </ul>
+        </section>
+
+        <section id="permissions" class="policy-card glass-card">
+          <h2>3. App Permissions &amp; Why They Are Requested</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>When Requested</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>CAMERA</code> (Optional)</td>
+                  <td>Runtime prompt only if you choose Camera scanning</td>
+                  <td>Captures live frames for offline ML Kit math expression recognition. You can deny this permission and still use the Photo Picker or type expressions manually.</td>
+                </tr>
+                <tr>
+                  <td><code>INTERNET</code></td>
+                  <td>Install-time (network access)</td>
+                  <td>Allows the Unity Ads SDK to request and display Banner, Interstitial, and Rewarded advertisements when online. Core calculators work offline.</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_NETWORK_STATE</code></td>
+                  <td>Install-time</td>
+                  <td>Detects online/offline connectivity so the app pauses ad requests when offline and resumes when connected.</td>
+                </tr>
+                <tr>
+                  <td><code>AD_ID</code> (SDK Manifest Merge)</td>
+                  <td>Merged by Unity Ads SDK</td>
+                  <td>Allows Unity Ads to access the Google Advertising ID (subject to your Android privacy settings and in-app consent preference).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note-muted">
+            Note: All Calculate uses Android's zero-permission Photo Picker (<code>PickVisualMedia</code>) when you choose an image from your gallery, so broad external storage/media permissions are not requested.
+          </p>
+        </section>
+
+        <section id="storage-security" class="policy-card glass-card">
+          <h2>4. Data Storage, Retention &amp; Security</h2>
+          <ul class="styled-list">
+            <li>
+              <strong>Local App Sandbox:</strong> Calculation history and preferences reside inside Android's private application storage directory on your device until you clear them in the app, clear app storage in Android settings, or uninstall All Calculate.
+            </li>
+            <li>
+              <strong>Android Device Backup:</strong> The app manifest currently declares <code>android:allowBackup="true"</code>. If Android Auto Backup is enabled on your device, Android may back up local app data to your personal Google account backup storage.
+              <span class="confirm-tag">Confirm Before Publishing: Verify whether Android Auto Backup will remain enabled or be restricted/disabled in production</span>
+            </li>
+            <li>
+              <strong>Transport &amp; SDK Security:</strong> All network communication initiated by the Unity Ads SDK uses standard encrypted HTTPS/TLS connections. While reasonable technical safeguards are used, no method of electronic storage or internet transmission is 100% secure.
+            </li>
+            <li>
+              <strong>Retention by Third Parties:</strong> Data collected directly by Unity Ads is retained according to Unity Technologies' data retention policies.
+            </li>
+          </ul>
+        </section>
+
+        <section id="advertising" class="policy-card glass-card">
+          <h2>5. Advertising &amp; Consent Choices (Unity Ads)</h2>
+          <p>
+            All Calculate uses <strong>Unity Ads</strong> (provided by Unity Technologies) to support free features. <strong>Google AdMob is not integrated</strong> into this app.
+          </p>
+          <ul class="styled-list">
+            <li>
+              <strong>Ad Formats Integrated:</strong> Banner ads (at the bottom of the main workspace), Interstitial ads (shown at natural navigation breaks with frequency and cooldown limits, never interrupting active calculations), and optional Rewarded Video ads (triggered only when you tap to watch an ad for bonus stars).
+            </li>
+            <li>
+              <strong>In-App Privacy &amp; Ad Preferences:</strong> On first launch, All Calculate prompts you to choose between <em>Allow Personalized</em> ads or <em>Non-Personalized Only</em> ads. Your selection is passed to Unity Ads via GDPR/privacy consent metadata (<code>gdpr.consent</code> and <code>privacy.consent</code>). You can update this preference anytime in <strong>Settings &gt; Personalized Ads Consent</strong>.
+            </li>
+            <li>
+              <strong>What Personalized vs. Non-Personalized Means:</strong> If you allow personalized ads, Unity Ads and its partners may use device identifiers and behavioral signals to show more relevant ads. If you choose non-personalized ads, ads may still use contextual data and limited technical signals (such as IP address or fraud-prevention identifiers) as described in Unity's privacy documentation.
+            </li>
+          </ul>
+
+          <div class="callout-confirm">
+            <strong>Confirm Before Publishing:</strong>
+            Verify in your Unity Ads Dashboard (Game ID: <code>800495295</code>) that GDPR/US State Privacy laws, age/COPPA restrictions, and any ad-partner configurations match your published Google Play Data Safety form and privacy disclosures.
+          </div>
+        </section>
+
+        <section id="third-party" class="policy-card glass-card">
+          <h2>6. Third-Party Services &amp; Privacy Policies</h2>
+          <p>The following third-party SDKs are integrated in All Calculate's current build:</p>
+
+          <div class="service-cards">
+            <article class="service-card">
+              <h3>Unity Ads (Unity Technologies)</h3>
+              <p>Serves Banner, Interstitial, and Rewarded Video ads when the device is online.</p>
+              <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" class="ext-link">
+                Read Unity Privacy Policy &rarr;
+              </a>
+            </article>
+
+            <article class="service-card">
+              <h3>Google ML Kit Text Recognition (On-Device)</h3>
+              <p>Used locally inside the Camera Scanner to parse printed/handwritten math expressions offline.</p>
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="ext-link">
+                Read Google Privacy Policy &rarr;
+              </a>
+              <p class="service-confirm">
+                <span class="confirm-tag">Confirm Before Publishing</span> Verify whether Google Play's Data Safety section requires declaring ML Kit SDK diagnostic/model telemetry based on your bundled vs. thin ML Kit dependency.
+              </p>
+            </article>
+          </div>
+
+          <p class="note-muted">
+            Note: Firebase Analytics, Firebase Crashlytics, Firebase Auth, Cloud Firestore, and Google AdMob are <strong>not</strong> active in this version of All Calculate.
+          </p>
+        </section>
+
+        <section id="children" class="policy-card glass-card">
+          <h2>7. Children's Privacy</h2>
+          <p>
+            All Calculate is a general-purpose utility and is <strong>not directed to children under the age of 13</strong> (or the applicable age of digital consent in your country or region, such as 16 in certain EEA jurisdictions).
+            <span class="confirm-tag">Confirm Before Publishing: Verify target age audience in Google Play Console</span>
+          </p>
+          <p>
+            We do not knowingly collect personally identifiable contact information (such as names or email addresses) from children. If you are a parent or legal guardian and believe your child has encountered inappropriate personalized advertising or provided personal information, please switch off personalized ads in <strong>Settings &gt; Personalized Ads Consent</strong>, adjust device advertising settings, or contact us using the contact section below.
+          </p>
+          <div class="callout-confirm">
+            <strong>Confirm Before Publishing:</strong>
+            If you choose to include children under 13 in your Google Play Target Audience or Google Play Families program, you must configure Unity Ads as child-directed (COPPA) and disable personalized ads before release.
+          </div>
+        </section>
+
+        <section id="deletion-rights" class="policy-card glass-card">
+          <h2>8. Data Deletion &amp; Your Privacy Rights</h2>
+          <p>You stay in control of your local data and advertising preferences at all times:</p>
+
+          <div class="accordion" id="rights-accordion">
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="true">
+                <span>How to Delete Local Calculation History &amp; App Data</span>
+                <span class="acc-icon" aria-hidden="true">−</span>
+              </button>
+              <div class="acc-panel">
+                <ul class="styled-list">
+                  <li><strong>Inside the App:</strong> Open <em>History &amp; Favorites</em> to delete individual entries or tap the Clear History button to remove non-favorite or all saved calculations.</li>
+                  <li><strong>Via Android Device Settings:</strong> Go to <em>Settings &gt; Apps &gt; All Calculate &gt; Storage &amp; cache &gt; Clear storage / Clear data</em> to permanently erase the local Room database and DataStore preferences.</li>
+                  <li><strong>Uninstalling:</strong> Uninstalling All Calculate deletes all locally stored app sandbox data from your device.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="false">
+                <span>How to Withdraw Ad Consent or Limit Ad Tracking</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel" hidden>
+                <ul class="styled-list">
+                  <li><strong>In-App Setting:</strong> Open <em>Settings</em> inside All Calculate and toggle <em>Personalized Ads Consent</em> off at any time.</li>
+                  <li><strong>Android System Settings:</strong> Open Android <em>Settings &gt; Privacy &gt; Ads</em> (or <em>Settings &gt; Google &gt; Ads</em>) to reset or delete your Android Advertising ID and opt out of ad personalization across apps.</li>
+                  <li><strong>Camera Access:</strong> Revoke Camera access anytime under <em>Settings &gt; Apps &gt; All Calculate &gt; Permissions &gt; Camera</em>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="false">
+                <span>Regional Privacy Rights (GDPR / EEA / UK &amp; US State Laws)</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel" hidden>
+                <p>
+                  Depending on your jurisdiction (such as the EEA, UK, or US states including California), you may have rights to access, correct, delete, or restrict processing of personal data, or to withdraw consent. Because All Calculate does not maintain user accounts or developer-side calculation databases, any developer-side request typically relates only to direct support emails you send us. For advertising data processed by Unity Technologies, you can also exercise rights directly through Unity's privacy portal.
+                  <span class="confirm-tag">Confirm Before Publishing: Add any country-specific legal entity or DPO details if required</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="changes" class="policy-card glass-card">
+          <h2>9. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in All Calculate's features, third-party SDK integrations, or applicable legal requirements. Any updates will be posted on this page with an updated effective date.
+          </p>
+        </section>
+
+        <section id="contact" class="policy-card glass-card contact-card">
+          <h2>10. Contact Us</h2>
+          <p>
+            If you have questions, feedback, or privacy/data deletion inquiries regarding <strong>All Calculate</strong>, please contact the developer:
+          </p>
+
+          <div class="contact-box">
+            <div class="contact-row">
+              <span class="contact-label">Developer / Publisher</span>
+              <span class="contact-value"><span class="placeholder">[Your Name or Company Name]</span> <span class="confirm-tag">Confirm</span></span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Contact Email</span>
+              <span class="contact-value">
+                <span id="contact-email-text" class="placeholder">[Your Email Address]</span>
+                <button type="button" id="copy-email-btn" class="mini-btn" aria-label="Copy contact email text">Copy</button>
+              </span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location / Jurisdiction</span>
+              <span class="contact-value"><span class="placeholder">[Your Country / Jurisdiction]</span> <span class="confirm-tag">Confirm</span></span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> All Calculate (<span class="placeholder">[Your Name or Company Name]</span>). All rights reserved.</p>
+      <a href="#top" class="back-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-fab" class="scroll-fab" aria-label="Scroll back to top" hidden>
+    &uarr;
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
